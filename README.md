@@ -42,7 +42,7 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**AZ-Eval**](https://github.com/nihatgaribli/AZ-Eval-benchmark) | Parallel Azerbaijani-English LLM benchmark (1006 human-verified items, 37 models). Shows that fine-tuning on a Cyrillic-script language damages Azerbaijani, while language relatedness predicts nothing | Python · LLM Eval · NLP |
+| [**AZ-Eval**](https://github.com/nihatgaribli/AZ-Eval-benchmark) | Parallel Azerbaijani-English LLM benchmark with a [live leaderboard](https://huggingface.co/spaces/nihatgaribli/az-eval-leaderboard) (926 human-verified questions, 63 models). 31 of the 35 open models tested score at least 20 points lower in Azerbaijani | Python · LLM Eval · NLP |
 | [**DSF-Net**](https://github.com/nihatgaribli/DSF-Net) | Dual-stream spectral-spatial network for detecting AI-generated images (CIFAKE): 95.71% accuracy, 13.2x smaller than ResNet-18, with a two-run replication study | PyTorch · Computer Vision |
 | [**origamicp**](https://github.com/nihatgaribli/origamicp) | Recovering origami crease patterns from images. Mountain/valley is identifiable only up to a global flip; a flip-invariant objective reaches 0.972 up-to-flip accuracy | PyTorch · U-Net · Geometry |
 | [**Apar Feedback Routing**](https://github.com/nihatgaribli/apar-feedback-routing) | Multilingual AZ/RU/EN support-ticket routing: TF-IDF baseline to XLM-R blend at 0.9186 macro-F1, CPU-only inference under a 600M-parameter budget | Python · XLM-R · ONNX |
