@@ -121,6 +121,10 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
 ## 📊 GitHub Analytics
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/profile-3d-contrib/profile-teal.svg" alt="3D contribution graph" />
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" />
 </p>
 
