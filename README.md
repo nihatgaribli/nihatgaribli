@@ -45,6 +45,8 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
 | [**AZ-Eval**](https://github.com/nihatgaribli/AZ-Eval-benchmark) | Parallel Azerbaijani-English LLM benchmark with a [live leaderboard](https://huggingface.co/spaces/nihatgaribli/az-eval-leaderboard) (926 human-verified questions, 63 models). 31 of the 35 open models tested score at least 20 points lower in Azerbaijani | Python · LLM Eval · NLP |
 | [**DSF-Net**](https://github.com/nihatgaribli/DSF-Net) | Dual-stream spectral-spatial network for detecting AI-generated images (CIFAKE): 95.71% accuracy, 13.2x smaller than ResNet-18, with a two-run replication study | PyTorch · Computer Vision |
 | [**origamicp**](https://github.com/nihatgaribli/origamicp) | Recovering origami crease patterns from images. Mountain/valley is identifiable only up to a global flip; a flip-invariant objective reaches 0.972 up-to-flip accuracy | PyTorch · U-Net · Geometry |
+| [**statscrutiny**](https://github.com/nihatgaribli/statscrutiny) | Conservative consistency checks for reported statistics (p-values, GRIM, GRIMMER, percentages, CIs, 2x2 tables) for editors and reviewers. On [PyPI](https://pypi.org/project/statscrutiny/) | Python · Metascience |
+| [**Azerbaijani Keyboard Layouts**](https://github.com/nihatgaribli/azerbaijani-keyboard-layouts) | Corpus-based comparison of QWERTY-Az, PÜŞUD and QWERTY+6 (same-finger bigrams, relearning burden), with installable layouts for Windows, macOS and Linux | Python · HCI |
 | [**Apar Feedback Routing**](https://github.com/nihatgaribli/apar-feedback-routing) | Multilingual AZ/RU/EN support-ticket routing: TF-IDF baseline to XLM-R blend at 0.9186 macro-F1, CPU-only inference under a 600M-parameter budget | Python · XLM-R · ONNX |
 | [**Soccer Tactical Analysis**](https://github.com/nihatgaribli/soccer-tactical-analysis) | Voronoi spatial analytics and an explainable-AI tactical analyst powered by the IBM Granite LLM | Python · LLM · Geometry |
 | [**CBAR ETL**](https://github.com/nihatgaribli/cbar-etl) | ETL pipeline for official AZN exchange rates from the Central Bank of Azerbaijan, with SQL analytics and a Streamlit dashboard | Python · PostgreSQL · Docker |
@@ -58,8 +60,22 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
 ## 📄 Publications & Datasets
 
 - **One Bit Per Sheet: Identifiability and Coherence in Crease-Pattern Recovery**. Preprint, SSRN, 2026. [ssrn.com/abstract=7291678](https://ssrn.com/abstract=7291678)
-- **AZ-Eval**: a parallel Azerbaijani-English benchmark. Dataset and code, Zenodo. [doi:10.5281/zenodo.22695091](https://doi.org/10.5281/zenodo.22695091)
+- **AZ-Eval**: a parallel Azerbaijani-English benchmark. Dataset and code, Zenodo. [doi:10.5281/zenodo.22695091](https://doi.org/10.5281/zenodo.22695091) · [Hugging Face](https://huggingface.co/datasets/nihatgaribli/az-eval)
 - **origamicp**: code and data for crease-pattern recovery, Zenodo. [doi:10.5281/zenodo.21848888](https://doi.org/10.5281/zenodo.21848888)
+- **Structural Origami Image Dataset** for fine-grained classification under geometric ambiguity, Zenodo. [doi:10.5281/zenodo.20526453](https://doi.org/10.5281/zenodo.20526453)
+- **statscrutiny**: software, Zenodo. [doi:10.5281/zenodo.24865378](https://doi.org/10.5281/zenodo.24865378)
+- **Azerbaijani keyboard layouts**: code, results and materials, Zenodo. [doi:10.5281/zenodo.25513440](https://doi.org/10.5281/zenodo.25513440)
+- **Token cost and reading comprehension in ASCII-folded Azerbaijani**: code and results, Zenodo. [doi:10.5281/zenodo.25431823](https://doi.org/10.5281/zenodo.25431823)
+- **AI-text detection in Azerbaijani with and without its special letters**: code and data, Zenodo. [doi:10.5281/zenodo.25612245](https://doi.org/10.5281/zenodo.25612245)
+- **ByT5-small Azerbaijani diacritics restoration** model, Hugging Face. [nihatgaribli/byt5-small-azerbaijani-diacritics](https://huggingface.co/nihatgaribli/byt5-small-azerbaijani-diacritics)
+
+---
+
+## 🧩 Open-Source Contributions
+
+- [vacanza/holidays#5030](https://github.com/vacanza/holidays/pull/5030): corrected the spelling of Azerbaijan holiday names (merged)
+- [alexeyev/awesome-azerbaijani-nlp#3](https://github.com/alexeyev/awesome-azerbaijani-nlp/pull/3) and [#4](https://github.com/alexeyev/awesome-azerbaijani-nlp/pull/4): added AZ-Eval and two Azerbaijani models (merged)
+- [ismayilzeynal/tabulint-oss-az#48](https://github.com/ismayilzeynal/tabulint-oss-az/pull/48): formalized CLI exit-code behavior (merged)
 
 ---
 
