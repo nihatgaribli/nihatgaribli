@@ -67,6 +67,9 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
 - **Azerbaijani keyboard layouts**: code, results and materials, Zenodo. [doi:10.5281/zenodo.25513440](https://doi.org/10.5281/zenodo.25513440)
 - **Token cost and reading comprehension in ASCII-folded Azerbaijani**: code and results, Zenodo. [doi:10.5281/zenodo.25431823](https://doi.org/10.5281/zenodo.25431823)
 - **AI-text detection in Azerbaijani with and without its special letters**: code and data, Zenodo. [doi:10.5281/zenodo.25612245](https://doi.org/10.5281/zenodo.25612245)
+- **DSF-Net**: code and results, Zenodo. [doi:10.5281/zenodo.25827027](https://doi.org/10.5281/zenodo.25827027)
+- **Apar feedback routing**: code, Zenodo. [doi:10.5281/zenodo.25827029](https://doi.org/10.5281/zenodo.25827029)
+- **Soccer tactical analysis**: code, Zenodo. [doi:10.5281/zenodo.25827031](https://doi.org/10.5281/zenodo.25827031)
 - **ByT5-small Azerbaijani diacritics restoration** model, Hugging Face. [nihatgaribli/byt5-small-azerbaijani-diacritics](https://huggingface.co/nihatgaribli/byt5-small-azerbaijani-diacritics)
 
 ---
