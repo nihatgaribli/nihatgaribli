@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64" role="img" aria-label="Focus Areas">
+<title>Focus Areas</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#0B132B"/><stop offset="1" stop-color="#1C2541"/>
+  </linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#5BC0BE"/><stop offset="1" stop-color="#5BC0BE" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<style>
+  .num { font: 700 15px 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; fill: #0B132B; }
+  .t { font: 700 25px 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #EAFDFC; }
+  .cmd { font: 500 14px 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; fill: #8D99AE; }
+  .dot { fill: #5BC0BE; animation: blink 1.6s ease-in-out infinite; }
+  @keyframes blink { 50% { opacity: .25; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect width="880" height="64" rx="14" fill="url(#bg)"/>
+<rect x=".5" y=".5" width="879" height="63" rx="14" fill="none" stroke="#3A506B" stroke-opacity=".7"/>
+<rect x="18" y="16" width="44" height="32" rx="8" fill="#5BC0BE"/>
+<text x="40" y="38" text-anchor="middle" class="num">06</text>
+<text x="80" y="41" class="t">Focus Areas</text>
+<text x="856" y="38" text-anchor="end" class="cmd">$ grep -r research</text>
+<circle cx="690.8" cy="33" r="4" class="dot"/>
+<rect x="80" y="51" width="220" height="2" rx="1" fill="url(#line)"/>
+</svg>

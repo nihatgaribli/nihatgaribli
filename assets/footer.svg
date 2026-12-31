@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="150" viewBox="0 0 1280 150" role="img" aria-label="Footer">
+<title>Footer</title>
+<style>
+  @keyframes drift { to { transform: translateX(-320px); } }
+  .q { font: italic 500 19px 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #EAFDFC; }
+  .a { font: 600 14px 'JetBrains Mono', 'Cascadia Code', Consolas, Menlo, monospace; fill: #5BC0BE; letter-spacing: 1px; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><clipPath id="c"><rect width="1280" height="150" rx="22"/></clipPath></defs>
+<g clip-path="url(#c)">
+  <rect width="1280" height="150" fill="#0B132B"/>
+  <path d="M0 104 Q 80 86 160 104 Q 240 122 320 104 Q 400 86 480 104 Q 560 122 640 104 Q 720 86 800 104 Q 880 122 960 104 Q 1040 86 1120 104 Q 1200 122 1280 104 Q 1360 86 1440 104 Q 1520 122 1600 104 Q 1680 86 1760 104 Q 1840 122 1920 104 Q 2000 86 2080 104 Q 2160 122 2240 104 Q 2320 86 2400 104 Q 2480 122 2560 104 V 150 H 0 Z" fill="#5BC0BE" fill-opacity="0.35" style="animation: drift 9s linear infinite"/><path d="M0 118 Q 80 106 160 118 Q 240 130 320 118 Q 400 106 480 118 Q 560 130 640 118 Q 720 106 800 118 Q 880 130 960 118 Q 1040 106 1120 118 Q 1200 130 1280 118 Q 1360 106 1440 118 Q 1520 130 1600 118 Q 1680 106 1760 118 Q 1840 130 1920 118 Q 2000 106 2080 118 Q 2160 130 2240 118 Q 2320 106 2400 118 Q 2480 130 2560 118 V 150 H 0 Z" fill="#5BC0BE" fill-opacity="0.55" style="animation: drift 13s linear infinite"/><path d="M0 132 Q 80 124 160 132 Q 240 140 320 132 Q 400 124 480 132 Q 560 140 640 132 Q 720 124 800 132 Q 880 140 960 132 Q 1040 124 1120 132 Q 1200 140 1280 132 Q 1360 124 1440 132 Q 1520 140 1600 132 Q 1680 124 1760 132 Q 1840 140 1920 132 Q 2000 124 2080 132 Q 2160 140 2240 132 Q 2320 124 2400 132 Q 2480 140 2560 132 V 150 H 0 Z" fill="#1C2541" fill-opacity="1" style="animation: drift 17s linear infinite"/>
+  <text x="640.0" y="58" text-anchor="middle" class="q">“Mathematics is not about numbers, equations, or algorithms. It is about understanding.”</text>
+  <text x="640.0" y="84" text-anchor="middle" class="a">W. P. THURSTON</text>
+</g>
+</svg>

@@ -1,11 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B132B,45:1C2541,100:5BC0BE&text=Nihat%20Garibli&fontAlign=50&fontAlignY=38&fontSize=52&fontColor=EAFDFC&desc=AI%20Researcher%20%7C%20Low-resource%20NLP%20%7C%20Computer%20Vision&descAlign=50&descAlignY=58" alt="Header" />
-</p>
-
-<p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=2300&pause=850&color=5BC0BE&center=true&vCenter=true&width=900&lines=Building+intelligent+systems+for+real-world+impact;Evaluating+LLMs+on+low-resource+languages;Computer+Vision+%7C+NLP+%7C+Graph+Theory;Open+to+research+and+engineering+collaborations" alt="Typing animation" />
-  </a>
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/assets/header.svg" alt="Nihat Garibli, AI Researcher at Baku State University" width="100%" />
 </p>
 
 <p align="center">
@@ -14,9 +8,10 @@
   <img src="https://img.shields.io/github/stars/nihatgaribli?style=for-the-badge&color=FFB703&labelColor=0B132B" alt="Total Stars" />
 </p>
 
----
 
-## 👋 About Me
+<p align="left">
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/assets/section-about.svg" alt="About Me" width="100%" />
+</p>
 
 I'm an AI Researcher at **Baku State University** and an MSc student in **Knowledge Acquisition Systems** at **Azerbaijan Technical University**. I earned my BSc in Computer Science at Baku State University and am completing a dual degree with **Holon Institute of Technology** (Israel). I work where mathematics meets applied AI: I like problems where a clean mathematical formulation tells you what a model can and cannot learn.
 
@@ -36,9 +31,10 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
   <img src="https://img.shields.io/badge/Open%20To-Collaboration-5BC0BE?style=flat-square" alt="Open To" />
 </p>
 
----
 
-## 🚀 Featured Projects
+<p align="left">
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/assets/section-projects.svg" alt="Featured Projects" width="100%" />
+</p>
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -55,9 +51,10 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
 | [**Data Science from Scratch**](https://github.com/nihatgaribli/data-science-tasks) | Core ML algorithms (K-Means, GMM, SVM) implemented from first principles | Python · NumPy |
 | [**Competitive Programming**](https://github.com/nihatgaribli?tab=repositories&q=&type=&language=c%2B%2B) | Solutions across [Codeforces](https://github.com/nihatgaribli/Codeforces), [CSES](https://github.com/nihatgaribli/CSES) and [Eolymp](https://github.com/nihatgaribli/Eolymp) | C++ · Algorithms |
 
----
 
-## 📄 Publications & Datasets
+<p align="left">
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/assets/section-publications.svg" alt="Publications &amp; Datasets" width="100%" />
+</p>
 
 - **One Bit Per Sheet: Identifiability and Coherence in Crease-Pattern Recovery**. Preprint, SSRN, 2026. [ssrn.com/abstract=7291678](https://ssrn.com/abstract=7291678)
 - **AZ-Eval**: a parallel Azerbaijani-English benchmark. Dataset and code, Zenodo. [doi:10.5281/zenodo.22695091](https://doi.org/10.5281/zenodo.22695091) · [Hugging Face](https://huggingface.co/datasets/nihatgaribli/az-eval)
@@ -72,17 +69,19 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
 - **Soccer tactical analysis**: code, Zenodo. [doi:10.5281/zenodo.25827031](https://doi.org/10.5281/zenodo.25827031)
 - **ByT5-small Azerbaijani diacritics restoration** model, Hugging Face. [nihatgaribli/byt5-small-azerbaijani-diacritics](https://huggingface.co/nihatgaribli/byt5-small-azerbaijani-diacritics)
 
----
 
-## 🧩 Open-Source Contributions
+<p align="left">
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/assets/section-oss.svg" alt="Open-Source Contributions" width="100%" />
+</p>
 
 - [vacanza/holidays#5030](https://github.com/vacanza/holidays/pull/5030): corrected the spelling of Azerbaijan holiday names (merged)
 - [alexeyev/awesome-azerbaijani-nlp#3](https://github.com/alexeyev/awesome-azerbaijani-nlp/pull/3) and [#4](https://github.com/alexeyev/awesome-azerbaijani-nlp/pull/4): added AZ-Eval and two Azerbaijani models (merged)
 - [ismayilzeynal/tabulint-oss-az#48](https://github.com/ismayilzeynal/tabulint-oss-az/pull/48): formalized CLI exit-code behavior (merged)
 
----
 
-## 🏆 Achievements & Highlights
+<p align="left">
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/assets/section-achievements.svg" alt="Achievements &amp; Highlights" width="100%" />
+</p>
 
 - 🥇 **7+ awards & honors** across competitions and programs
 - 💻 **ICPC (Azerbaijan)**: competitor, now coaching the Baku State University teams
@@ -90,9 +89,10 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
 - 🤖 **Robotex**: robotics competition placements
 - 🧪 Hackathon participant with hands-on data-analysis experience
 
----
 
-## 🧠 Focus Areas
+<p align="left">
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/assets/section-focus.svg" alt="Focus Areas" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Machine%20Learning-00A6FB?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
@@ -111,17 +111,19 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
 | Data Engineering | PostgreSQL, Docker, Streamlit | End-to-end pipelines and dashboards |
 | Math for AI | Graph theory, probability, linear algebra | Bridging theory with practical AI systems |
 
----
 
-## 🛠️ Tech Stack
+<p align="left">
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/assets/section-stack.svg" alt="Tech Stack" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,cpp,postgres,docker,git,github,vscode,linux&perline=12" alt="Tech Stack" />
 </p>
 
----
 
-## 📊 GitHub Analytics
+<p align="left">
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/assets/section-analytics.svg" alt="GitHub Analytics" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/profile-3d-contrib/profile-teal.svg" alt="3D contribution graph" />
@@ -140,17 +142,19 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
   <img src="https://streak-stats.demolab.com?user=nihatgaribli&theme=transparent&hide_border=true&stroke=5BC0BE&ring=3A86FF&fire=FFB703&currStreakLabel=5BC0BE" alt="GitHub Streak" />
 </p>
 
----
 
-## 🐍 Contribution Graph
+<p align="left">
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/assets/section-snake.svg" alt="Contribution Graph" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
 </p>
 
----
 
-## 🤝 Connect With Me
+<p align="left">
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/assets/section-connect.svg" alt="Connect With Me" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nihatgaribli/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -164,7 +168,5 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B132B,100:5BC0BE&height=2&section=footer" alt="divider" />
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/assets/footer.svg" alt="Mathematics is not about numbers, equations, or algorithms. It is about understanding. (W. P. Thurston)" width="100%" />
 </p>
-
-<p align="center"><i>"Mathematics is not about numbers, equations, or algorithms. It is about understanding." (W. P. Thurston)</i></p>
