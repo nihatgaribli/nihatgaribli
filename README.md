@@ -130,16 +130,16 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile details" />
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/profile-summary-card-output/prussian/0-profile-details.svg" alt="Profile details" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" />
-  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/profile-summary-card-output/prussian/3-stats.svg" alt="GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/profile-summary-card-output/prussian/1-repos-per-language.svg" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=nihatgaribli&theme=transparent&hide_border=true&stroke=5BC0BE&ring=3A86FF&fire=FFB703&currStreakLabel=5BC0BE" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=nihatgaribli&background=0B132B&border=3A506B&border_radius=14&stroke=3A506B&ring=5BC0BE&fire=7EE0D8&currStreakNum=EAFDFC&currStreakLabel=5BC0BE&sideNums=EAFDFC&sideLabels=8D99AE&dates=8D99AE" alt="GitHub Streak" />
 </p>
 
 
