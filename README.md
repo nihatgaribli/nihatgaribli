@@ -23,7 +23,7 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
 - 🇦🇿 Building **[AZ-Eval](https://github.com/nihatgaribli/AZ-Eval-benchmark)**, an open parallel Azerbaijani-English LLM benchmark
 - 🎯 Open to **research collaborations**, **AI/ML engineering roles** and **conference connections**
 - 📫 Reach me at **nihatgaribli25@gmail.com**
-- 🧾 ORCID: [0009-0003-4755-6356](https://orcid.org/0009-0003-4755-6356)
+- 🧾 ORCID: [0009-0003-4755-6356](https://orcid.org/0009-0003-4755-6356) · [Google Scholar](https://scholar.google.com/citations?user=vY4qD0EAAAAJ)
 
 <p align="left">
   <img src="https://img.shields.io/badge/Base-Baku%2C%20Azerbaijan-1C2541?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
@@ -77,17 +77,20 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
 - [vacanza/holidays#5030](https://github.com/vacanza/holidays/pull/5030): corrected the spelling of Azerbaijan holiday names (merged)
 - [alexeyev/awesome-azerbaijani-nlp#3](https://github.com/alexeyev/awesome-azerbaijani-nlp/pull/3) and [#4](https://github.com/alexeyev/awesome-azerbaijani-nlp/pull/4): added AZ-Eval and two Azerbaijani models (merged)
 - [ismayilzeynal/tabulint-oss-az#48](https://github.com/ismayilzeynal/tabulint-oss-az/pull/48): formalized CLI exit-code behavior (merged)
+- [scrapinghub/dateparser#1700](https://github.com/scrapinghub/dateparser/pull/1700): parse Azerbaijani relative dates such as "3 gün əvvəl" (approved)
+- [explosion/spaCy#14134](https://github.com/explosion/spaCy/pull/14134): fix Azerbaijani number words and ordinals in `like_num` (open)
+- [cp-algorithms/cp-algorithms#1796](https://github.com/cp-algorithms/cp-algorithms/pull/1796): state the convex hull optimality claim exactly (open)
 
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/nihatgaribli/nihatgaribli/main/assets/section-achievements.svg" alt="Achievements &amp; Highlights" width="100%" />
 </p>
 
-- 🥇 **7+ awards & honors** across competitions and programs
-- 💻 **ICPC (Azerbaijan)**: competitor, now coaching the Baku State University teams
+- 🏆 **ICPC 2025**: Honorable Mention at the Northern Eurasia Finals, Third Award at the Azerbaijan Regional Contest (team BSU 1)
+- 🧑‍🏫 **ICPC 2026 co-coach**: Third Award and Honors at the Azerbaijan Regional Contest, Honorable Mention for both BSU teams at the Northern Eurasia Finals
+- 🤖 **Robotex**: 3rd place at the Azerbaijan-Eurasia Championship, 2nd place in Turkey, World Finals qualifier
+- 🧪 **BSU Hackathon 2026**: organizer and mentor
 - 🤝 **HackerRank Campus Crew** at Baku State University
-- 🤖 **Robotex**: robotics competition placements
-- 🧪 Hackathon participant with hands-on data-analysis experience
 
 
 <p align="left">
@@ -160,6 +163,8 @@ I'm an AI Researcher at **Baku State University** and an MSc student in **Knowle
   <a href="https://www.linkedin.com/in/nihatgaribli/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:nihatgaribli25@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://x.com/gaar1bli"><img src="https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://scholar.google.com/citations?user=vY4qD0EAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+  <a href="https://nihatgaribli.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-5BC0BE?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.instagram.com/nihatgaribi/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://www.youtube.com/@nihatgaribli25"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
   <a href="https://orcid.org/0009-0003-4755-6356"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
